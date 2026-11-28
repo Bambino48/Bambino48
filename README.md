@@ -2,7 +2,7 @@
 
 ### Développeur logiciel · Java/Kotlin · Spring Boot
 
-Je conçois des applications web et des services backend qui répondent à des besoins concrets. Basé à **San Pedro, Côte d’Ivoire**, je m’intéresse à la conception d’API, à la sécurité applicative et à la qualité du code.
+Je conçois des applications web et des services backend pour répondre à des besoins concrets. Basé à **San Pedro, Côte d’Ivoire**, je porte une attention particulière à la qualité du code, à la sécurité applicative et à la maintenabilité.
 
 ## Compétences
 
@@ -13,16 +13,17 @@ Je conçois des applications web et des services backend qui répondent à des b
 | Web | TypeScript, React, Next.js, Angular |
 | Mobile | Flutter |
 
-## Projets publics
+## Projets sélectionnés
 
-- **[NeuroBot](https://github.com/Bambino48/NeuroBot)** — application web conversationnelle autour des neurosciences, intégrant l’API Gemini.
-- **[Portfolio](https://github.com/Bambino48/Portfolio)** — site personnel présentant mon parcours, mes compétences et mes projets.
-- **[Chat-Room](https://github.com/Bambino48/Chat-Room)** — projet Node.js réalisé dans le cadre d’une formation.
+- **[NeuroBot](https://github.com/Bambino48/NeuroBot)** — prototype web conversationnel consacré aux neurosciences, avec une API backend et Gemini.
+- **[Portfolio](https://github.com/Bambino48/Portfolio)** — site personnel de présentation, construit en HTML, CSS et JavaScript.
 
-## Ma démarche
+## Approche
 
-Je transforme des besoins métier en solutions numériques maintenables, avec une attention particulière portée à la sécurité, à l’expérience utilisateur et à l’évolution du produit.
+Je cherche à transformer des besoins métier en solutions numériques utiles et évolutives. Mes domaines d’intérêt incluent la santé, l’éducation et les services locaux.
 
-## Contact
+Les autres dépôts publics comprennent des exercices et des ressources de formation, distincts de ces projets personnels.
 
-Ouvert aux échanges professionnels, aux collaborations et aux missions freelance dans le développement logiciel.
+## Collaborations
+
+Ouvert aux échanges professionnels, aux collaborations et aux missions freelance en développement logiciel.
