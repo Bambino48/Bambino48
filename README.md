@@ -1,20 +1,28 @@
 # Ibrahim Bamba
 
-### Développeur logiciel — Java/Kotlin, Spring Boot et applications web
+### Développeur logiciel · Java/Kotlin · Spring Boot
 
-Basé à San Pedro, en Côte d’Ivoire, je développe des applications web et backend pour répondre à des besoins concrets. Je m’intéresse particulièrement à la sécurité, à la qualité du code et à la conception de solutions évolutives.
+Je conçois des applications web et des services backend qui répondent à des besoins concrets. Basé à **San Pedro, Côte d’Ivoire**, je m’intéresse à la conception d’API, à la sécurité applicative et à la qualité du code.
 
-### Technologies
+## Compétences
 
-- **Backend :** Java, Kotlin, Spring Boot
-- **Bases de données :** PostgreSQL
-- **Web :** TypeScript, React, Next.js, Angular
-- **Mobile :** Flutter
+| Domaine | Technologies |
+| --- | --- |
+| Backend | Java, Kotlin, Spring Boot, API REST |
+| Données | PostgreSQL |
+| Web | TypeScript, React, Next.js, Angular |
+| Mobile | Flutter |
 
-### Ce que je construis
+## Projets publics
 
-Je travaille sur des projets numériques dans les domaines de la santé, de l’éducation et des services locaux. Je cherche à transformer des besoins métier en applications maintenables et utiles.
+- **[NeuroBot](https://github.com/Bambino48/NeuroBot)** — application web conversationnelle autour des neurosciences, intégrant l’API Gemini.
+- **[Portfolio](https://github.com/Bambino48/Portfolio)** — site personnel présentant mon parcours, mes compétences et mes projets.
+- **[Chat-Room](https://github.com/Bambino48/Chat-Room)** — projet Node.js réalisé dans le cadre d’une formation.
 
-### Collaborations
+## Ma démarche
 
-Ouvert aux opportunités professionnelles et aux missions freelance.
+Je transforme des besoins métier en solutions numériques maintenables, avec une attention particulière portée à la sécurité, à l’expérience utilisateur et à l’évolution du produit.
+
+## Contact
+
+Ouvert aux échanges professionnels, aux collaborations et aux missions freelance dans le développement logiciel.
