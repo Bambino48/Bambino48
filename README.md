@@ -13,16 +13,17 @@ Je conçois des applications web et des services backend pour répondre à des b
 | Web | TypeScript, React, Next.js, Angular |
 | Mobile | Flutter |
 
-## Projets sélectionnés
+## Projets publics
 
-- **[NeuroBot](https://github.com/Bambino48/NeuroBot)** — prototype web conversationnel consacré aux neurosciences, avec une API backend et Gemini.
-- **[Portfolio](https://github.com/Bambino48/Portfolio)** — site personnel de présentation, construit en HTML, CSS et JavaScript.
+- **[NeuroBot](https://github.com/Bambino48/NeuroBot)** — prototype web conversationnel autour des neurosciences, avec une API backend et Gemini.
+- **[Portfolio](https://github.com/Bambino48/Portfolio)** — site personnel de présentation réalisé en HTML, CSS et JavaScript.
+- **[Chat-Room](https://github.com/Bambino48/Chat-Room)** — application de messagerie React et Node.js réalisée dans le cadre d’une formation.
 
 ## Approche
 
 Je cherche à transformer des besoins métier en solutions numériques utiles et évolutives. Mes domaines d’intérêt incluent la santé, l’éducation et les services locaux.
 
-Les autres dépôts publics comprennent des exercices et des ressources de formation, distincts de ces projets personnels.
+Les projets de formation sont indiqués comme tels. Cette sélection évoluera à mesure que de nouveaux projets seront prêts à être présentés.
 
 ## Collaborations
 
